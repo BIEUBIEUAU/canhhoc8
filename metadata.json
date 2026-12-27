@@ -1,0 +1,6 @@
+{
+  "name": "Canh Học",
+  "description": "Ứng dụng giám sát học tập ngoại tuyến cho trẻ em với CameraX, ML Kit, chế độ nghỉ giải lao, xin phép rời bàn, nhắc uống nước và thống kê cục bộ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
